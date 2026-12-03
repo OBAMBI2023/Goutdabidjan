@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Restaurant application
+- Keep catalogue data and total calculations in the browser-safe restaurant module so screens and pricing tests share the same rules.
+- Keep local demonstration state in RestaurantProvider and hydrate browser storage after mount to avoid SSR hydration mismatches.
+- Use individual TanStack content routes with a shared restaurant shell and screen components so all navigation has a real destination.
+- Keep restaurant presentation and semantic colors in src/styles.css so the mobile and desktop experiences share one visual system.
